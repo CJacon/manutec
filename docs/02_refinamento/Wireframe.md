@@ -2,3 +2,12 @@
 
 ### Alertas de Manutenção
 
+<img width="1280" height="720" alt="wireframe-alertas-de-manutencao" src="https://github.com/user-attachments/assets/9c155daa-8ef4-4e02-a817-6f4512a491e8" />
+
+### Atribuição de Chamados
+
+<img width="1280" height="720" alt="wireframe-atribuicao-de-chamados" src="https://github.com/user-attachments/assets/f958bccf-a315-4680-b0d6-a08f2b4f1216" />
+
+### Autenticação e Acesso
+
+<img width="1280" height="720" alt="wireframe-autenticacao-e-acesso" src="https://github.com/user-attachments/assets/cc7fd59d-167b-4a34-b3b8-19d94778ce58" />
