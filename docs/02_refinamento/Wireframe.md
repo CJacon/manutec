@@ -18,6 +18,8 @@
 
 ### Histórico de manutenção
 
+<img width="1280" height="720" alt="wireframe-historico-de-manutencoes" src="https://github.com/user-attachments/assets/c5247102-12fb-4448-8488-327f28545a29" />
+
 ### Manutenção preventiva
 
 ### Registro de execução
