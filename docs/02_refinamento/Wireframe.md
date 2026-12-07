@@ -14,6 +14,8 @@
 
 ### Gestão de equipamentos
 
+<img width="1280" height="720" alt="wireframe-gestao-de-equipamentos" src="https://github.com/user-attachments/assets/85a628c4-8043-419b-af44-d1f90413439d" />
+
 ### Histórico de manutenção
 
 ### Manutenção preventiva
