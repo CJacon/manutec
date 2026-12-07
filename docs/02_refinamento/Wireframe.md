@@ -25,3 +25,5 @@
 <img width="1280" height="720" alt="wireframe-manutencao-preventiva" src="https://github.com/user-attachments/assets/c2c5137c-783b-4ee1-84f7-36b84a49ed1b" />
 
 ### Registro de execução
+
+<img width="1220" height="720" alt="wireframe-registro-de-execucao" src="https://github.com/user-attachments/assets/43c09b2c-7ae6-4e65-97ec-ce8459274bcb" />
