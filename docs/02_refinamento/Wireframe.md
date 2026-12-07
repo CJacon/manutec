@@ -27,3 +27,13 @@
 ### Registro de execução
 
 <img width="1220" height="720" alt="wireframe-registro-de-execucao" src="https://github.com/user-attachments/assets/43c09b2c-7ae6-4e65-97ec-ce8459274bcb" />
+
+
+<img width="1940" height="590" alt="image" src="https://github.com/user-attachments/assets/3639f5f8-4e04-4108-b3f9-a27430c124da" />
+
+<img width="1940" height="590" alt="image" src="https://github.com/user-attachments/assets/cddf4f78-79e8-49fe-8aa2-c9bf9517b519" />
+
+
+<img width="1940" height="590" alt="image" src="https://github.com/user-attachments/assets/a3fe9513-7b4b-4cdf-bf80-c178aac3c5be" />
+
+
