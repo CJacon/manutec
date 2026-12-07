@@ -11,3 +11,11 @@
 ### Autenticação e Acesso
 
 <img width="1280" height="720" alt="wireframe-autenticacao-e-acesso" src="https://github.com/user-attachments/assets/cc7fd59d-167b-4a34-b3b8-19d94778ce58" />
+
+### Gestão de equipamentos
+
+### Histórico de manutenção
+
+### Manutenção preventiva
+
+### Registro de execução
